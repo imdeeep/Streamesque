@@ -4,6 +4,7 @@ Streamesque is a **Kafka inspired event streaming system** built from scratch to
 
 The goal of this project is **not to replace Kafka**, but to build a **minimal, single node version** that demonstrates the core ideas behind Kafka such as append only logs, offsets, replay, batching, and decoupled producers and consumers.
 
+Youtube Video : https://youtu.be/qDB0AWP8KGs
 ---
 
 ## What I built
